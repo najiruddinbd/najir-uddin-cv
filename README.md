@@ -26,7 +26,6 @@ This project presents my personal profile, contact information, career objective
 ## Project Structure
 
 ```text
-najir-uddin-cv/
 ├── index.html
 ├── najir-profile.png
 └── README.md
